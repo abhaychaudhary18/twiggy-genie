@@ -1,0 +1,376 @@
+{
+  "intents": 40,
+  "successes": 38,
+  "success_rate": 95,
+  "constraint_violations": 0,
+  "avg_tool_calls": 2.38,
+  "avg_latency_ms": 6.62,
+  "estimated_llm_cost_usd": 0,
+  "mode": "in-process HTTP (deterministic, no paid LLM)",
+  "results": [
+    {
+      "id": 1,
+      "type": "preview",
+      "total": 272,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 43
+    },
+    {
+      "id": 2,
+      "type": "preview",
+      "total": 483,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 11
+    },
+    {
+      "id": 3,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 2
+    },
+    {
+      "id": 4,
+      "type": "clarify",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 5,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 6,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 7,
+      "type": "preview",
+      "total": 92,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 9
+    },
+    {
+      "id": 8,
+      "type": "preview",
+      "total": 462,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 10
+    },
+    {
+      "id": 9,
+      "type": "preview",
+      "total": 187,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 11
+    },
+    {
+      "id": 10,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 10
+    },
+    {
+      "id": 11,
+      "type": "clarify",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 12,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 2
+    },
+    {
+      "id": 13,
+      "type": "preview",
+      "total": 100,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 5
+    },
+    {
+      "id": 14,
+      "type": "preview",
+      "total": 204,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 14
+    },
+    {
+      "id": 15,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": false,
+      "reasons": [
+        "preview missing"
+      ],
+      "latency_ms": 10
+    },
+    {
+      "id": 16,
+      "type": "preview",
+      "total": 322,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 6
+    },
+    {
+      "id": 17,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 18,
+      "type": "clarify",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 1
+    },
+    {
+      "id": 19,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 2
+    },
+    {
+      "id": 20,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 10
+    },
+    {
+      "id": 21,
+      "type": "preview",
+      "total": 143,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 15
+    },
+    {
+      "id": 22,
+      "type": "preview",
+      "total": 456,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 12
+    },
+    {
+      "id": 23,
+      "type": "preview",
+      "total": 286,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 6
+    },
+    {
+      "id": 24,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 6
+    },
+    {
+      "id": 25,
+      "type": "clarify",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 7
+    },
+    {
+      "id": 26,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 1
+    },
+    {
+      "id": 27,
+      "type": "preview",
+      "total": 100,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 6
+    },
+    {
+      "id": 28,
+      "type": "preview",
+      "total": 286,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 5
+    },
+    {
+      "id": 29,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": false,
+      "reasons": [
+        "preview missing"
+      ],
+      "latency_ms": 3
+    },
+    {
+      "id": 30,
+      "type": "preview",
+      "total": 341,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 2
+    },
+    {
+      "id": 31,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 32,
+      "type": "clarify",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 33,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 34,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 3
+    },
+    {
+      "id": 35,
+      "type": "preview",
+      "total": 286,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 5
+    },
+    {
+      "id": 36,
+      "type": "preview",
+      "total": 456,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 7
+    },
+    {
+      "id": 37,
+      "type": "preview",
+      "total": 341,
+      "confirmed": true,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 38,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 4
+    },
+    {
+      "id": 39,
+      "type": "clarify",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 2
+    },
+    {
+      "id": 40,
+      "type": "alternative",
+      "total": 0,
+      "confirmed": false,
+      "success": true,
+      "reasons": [],
+      "latency_ms": 1
+    }
+  ]
+}

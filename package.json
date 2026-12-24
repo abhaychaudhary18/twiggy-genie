@@ -1,0 +1,13 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "validate": "node validate-artifact.mjs",
+    "test": "node test.mjs && node check-pages.mjs",
+    "eval": "node eval.mjs",
+    "start": "node local.mjs"
+  }
+}
