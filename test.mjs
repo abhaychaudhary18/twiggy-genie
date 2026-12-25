@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';import {handle} from './dist/server/index.js';
+import assert from 'node:assert/strict';import {handle} from '../dist/server/index.js';
 const req=async(path,body,token,method='POST')=>{const res=await handle(new Request('http://local'+path,{method,headers:{'content-type':'application/json',...(token?{authorization:'Bearer '+token}:{})},...(body!==undefined?{body:JSON.stringify(body)}:{})}),{});return {status:res.status,body:await res.json()}};
 const token=async(p)=> (await req('/api/eval/token',p)).body.token;
 const a=await token({city:'Bengaluru',diet:'veg',allergens:['peanut'],budget:500}),b=await token({city:'Bengaluru',diet:'nonveg',allergens:[],budget:500});

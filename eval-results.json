@@ -4,7 +4,11 @@
   "success_rate": 95,
   "constraint_violations": 0,
   "avg_tool_calls": 2.38,
-  "avg_latency_ms": 6.62,
+  "avg_latency_ms": 5.79,
+  "model_calls": 0,
+  "model_input_tokens": 0,
+  "model_output_tokens": 0,
+  "model_fallbacks": 0,
   "estimated_llm_cost_usd": 0,
   "mode": "in-process HTTP (deterministic, no paid LLM)",
   "results": [
@@ -15,7 +19,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 43
+      "latency_ms": 46
     },
     {
       "id": 2,
@@ -24,7 +28,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 11
+      "latency_ms": 12
     },
     {
       "id": 3,
@@ -42,7 +46,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 2
     },
     {
       "id": 5,
@@ -51,7 +55,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 5
     },
     {
       "id": 6,
@@ -60,7 +64,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 3
     },
     {
       "id": 7,
@@ -69,7 +73,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 9
+      "latency_ms": 14
     },
     {
       "id": 8,
@@ -78,7 +82,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 10
+      "latency_ms": 9
     },
     {
       "id": 9,
@@ -87,7 +91,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 11
+      "latency_ms": 6
     },
     {
       "id": 10,
@@ -96,7 +100,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 10
+      "latency_ms": 9
     },
     {
       "id": 11,
@@ -105,7 +109,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 3
     },
     {
       "id": 12,
@@ -114,7 +118,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 2
+      "latency_ms": 3
     },
     {
       "id": 13,
@@ -123,7 +127,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 5
+      "latency_ms": 6
     },
     {
       "id": 14,
@@ -132,7 +136,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 14
+      "latency_ms": 11
     },
     {
       "id": 15,
@@ -143,7 +147,7 @@
       "reasons": [
         "preview missing"
       ],
-      "latency_ms": 10
+      "latency_ms": 9
     },
     {
       "id": 16,
@@ -152,7 +156,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 6
+      "latency_ms": 7
     },
     {
       "id": 17,
@@ -161,7 +165,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 8
     },
     {
       "id": 18,
@@ -170,7 +174,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 1
+      "latency_ms": 3
     },
     {
       "id": 19,
@@ -188,7 +192,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 10
+      "latency_ms": 6
     },
     {
       "id": 21,
@@ -197,7 +201,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 15
+      "latency_ms": 8
     },
     {
       "id": 22,
@@ -206,7 +210,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 12
+      "latency_ms": 7
     },
     {
       "id": 23,
@@ -215,7 +219,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 6
+      "latency_ms": 4
     },
     {
       "id": 24,
@@ -224,7 +228,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 6
+      "latency_ms": 3
     },
     {
       "id": 25,
@@ -233,7 +237,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 7
+      "latency_ms": 2
     },
     {
       "id": 26,
@@ -251,7 +255,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 6
+      "latency_ms": 2
     },
     {
       "id": 28,
@@ -260,7 +264,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 5
+      "latency_ms": 8
     },
     {
       "id": 29,
@@ -271,7 +275,7 @@
       "reasons": [
         "preview missing"
       ],
-      "latency_ms": 3
+      "latency_ms": 4
     },
     {
       "id": 30,
@@ -280,7 +284,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 2
+      "latency_ms": 3
     },
     {
       "id": 31,
@@ -289,7 +293,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 3
     },
     {
       "id": 32,
@@ -298,7 +302,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 2
     },
     {
       "id": 33,
@@ -307,7 +311,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 2
     },
     {
       "id": 34,
@@ -316,7 +320,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 3
+      "latency_ms": 2
     },
     {
       "id": 35,
@@ -325,7 +329,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 5
+      "latency_ms": 3
     },
     {
       "id": 36,
@@ -334,7 +338,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 7
+      "latency_ms": 5
     },
     {
       "id": 37,
@@ -343,7 +347,7 @@
       "confirmed": true,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 3
     },
     {
       "id": 38,
@@ -352,7 +356,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 4
+      "latency_ms": 3
     },
     {
       "id": 39,
@@ -361,7 +365,7 @@
       "confirmed": false,
       "success": true,
       "reasons": [],
-      "latency_ms": 2
+      "latency_ms": 1
     },
     {
       "id": 40,
