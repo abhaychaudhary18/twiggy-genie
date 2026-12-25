@@ -3,11 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {"node": ">=24"},
   "scripts": {
-    "build": "node build.mjs",
-    "validate": "node validate-artifact.mjs",
-    "test": "node test.mjs && node check-pages.mjs",
-    "eval": "node eval.mjs",
-    "start": "node local.mjs"
+    "build": "node bootstrap.mjs build",
+    "start": "node bootstrap.mjs start",
+    "dev": "node bootstrap.mjs dev",
+    "test": "node bootstrap.mjs test",
+    "eval": "node bootstrap.mjs eval",
+    "test:mcp": "node bootstrap.mjs test:mcp",
+    "test:model": "node bootstrap.mjs test:model"
   }
 }

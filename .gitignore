@@ -3,3 +3,5 @@ site.tar.gz
 .env
 *.sqlite*
 node_modules/
+
+.twiggy-runtime/

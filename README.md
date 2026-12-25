@@ -1,8 +1,8 @@
 # Twiggy Genie
 
-**Latest source:** [Twiggy-Genie.zip](./Twiggy-Genie.zip) contains the complete, portable source tree, original dataset and image assets. Extract it and run the Quick Start in the extracted `twiggy-genie` directory. The individual root source files are for convenient review; use the archive for the runnable project.
+**Latest source:** [Twiggy-Genie.zip](./Twiggy-Genie.zip) contains the complete, portable source tree, original dataset and image assets. The root npm scripts automatically unpack the archive and install project dependencies on the first run (requires Node 24+ on Windows, macOS or Linux). Alternatively, extract it manually and run the Quick Start inside the extracted `twiggy-genie` directory. The individual root source files are for convenient review.
 
-A functional food-ordering service with a responsive Genie chat, shared commerce API and authenticated MCP endpoint. Uses the provided 120 restaurants, 3,000 dishes, 40 intents across six Indian cities. No real payments or food delivery.
+A functional food-ordering service with a responsive Genie chat, shared commerce API and authenticated MCP endpoint. Uses the provided 120 restaurants, 3,000 dishes, 40 intents across six Indian cities. No real payments or food delivery. The live Gemini function call was verified with a two-paratha order preview (₹456), and placement succeeded only after explicit yes. The native OAuth MCP view_cart tool also responded successfully.
 
 ## Quick start
 Requires Node.js 24+ (uses built-in SQLite and Web Crypto).
@@ -64,7 +64,7 @@ Run npm run build && npm run eval. For a deployed origin, use TWIGGY_BASE_URL=ht
 
 Two sample intents request chicken biryani in Delhi/Pune, where the dataset has no matching open restaurants. Genie safely offers an alternative rather than silently substituting. An earlier spicy request failed because the parser treated “that” as a restaurant marker; requiring a word boundary fixed it. Results represent dataset outcomes, not hidden-test results.
 
-See ARCHITECTURE.md for security and implementation tradeoffs. The hybrid planner uses Gemini function calling when configured, with deterministic validation and fallback. SSE streams completed tool results and reply chunks. The official MCP TypeScript SDK integration test connects over actual Streamable HTTP, checks all eight typed tools, diet/allergen and budget rejection, cross-account isolation, replay rejection, placement and tracking. Run npm run test:mcp or TWIGGY_BASE_URL=https://twiggy-genie-food.beneficialoffer128.chatgpt.site TWIGGY_MCP_PATH=/api/mcp npm run test:mcp. The hosted gateway owns /mcp; the standalone server accepts the required exact path.
+See ARCHITECTURE.md for security and implementation tradeoffs. The hybrid planner uses Gemini function calling when configured, with deterministic validation and fallback. SSE streams completed tool results and reply chunks. The official MCP TypeScript SDK integration test passed locally and against the live hosted /api/mcp endpoint and connects over actual Streamable HTTP, checks all eight typed tools, diet/allergen and budget rejection, cross-account isolation, replay rejection, placement and tracking. Run npm run test:mcp or TWIGGY_BASE_URL=https://twiggy-genie-food.beneficialoffer128.chatgpt.site TWIGGY_MCP_PATH=/api/mcp npm run test:mcp. The hosted gateway owns /mcp; the standalone server accepts the required exact path.
 
 ## Web pages
 
