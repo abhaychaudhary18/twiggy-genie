@@ -1,0 +1,56 @@
+name: Twiggy Genie CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: twiggy-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install root launcher
+        run: npm ci
+      - name: Build complete application
+        run: npm run build
+      - name: Commerce and security tests
+        run: npm test
+      - name: MCP Streamable HTTP client tests
+        run: npm run test:mcp
+      - name: Mocked Gemini tool-calling tests
+        run: npm run test:model
+      - name: Conversation, voice and payment regression checks
+        working-directory: .twiggy-runtime/twiggy-genie
+        run: |
+          node scripts/check-conversation.mjs
+          node scripts/check-voice.mjs
+          node scripts/check-payment.mjs
+      - name: Deterministic intent benchmark
+        run: npm run eval
+      - name: Enforce benchmark safety and quality thresholds
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; import assert from 'node:assert/strict'; const x=JSON.parse(fs.readFileSync('.twiggy-runtime/twiggy-genie/eval-results.json','utf8')); assert(x.intents>=25,'At least 25 intents must run'); assert.equal(x.constraint_violations,0,'Constraint violations are not allowed'); assert(x.success_rate>=90,'Task success fell below 90%'); console.log('Benchmark thresholds passed');"
+      - name: Preserve evaluation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: twiggy-eval-results
+          path: .twiggy-runtime/twiggy-genie/eval-results.json
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 14
